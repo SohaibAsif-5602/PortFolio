@@ -34,8 +34,8 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="#hero" className="text-xl font-bold text-primary">
+      <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+        <a href="#hero" className="text-3xl font-bold text-primary">
           SA<span className="text-accent">.</span>
         </a>
 
@@ -45,7 +45,7 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-muted hover:text-foreground transition-colors duration-200"
+              className="text-base text-muted hover:text-foreground transition-colors duration-200"
             >
               {link.label}
             </a>
@@ -76,7 +76,7 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setIsMobileOpen(false)}
-                  className="text-sm text-muted hover:text-foreground transition-colors"
+                  className="text-base text-muted hover:text-foreground transition-colors"
                 >
                   {link.label}
                 </a>

@@ -4,7 +4,8 @@
     "title": "Software Engineer",
     "subtitle": "Full-Stack Developer specializing in React, Next.js, Node.js & .NET",
     "description": "I build modern, performant web and mobile applications. Currently working at TECFolk Pvt. Ltd., crafting scalable SaaS solutions with cutting-edge technologies.",
-    "resumeUrl": "/resume.pdf"
+    "resumeUrl": "/resume.pdf",
+    "profileImage": "/uploads/hero/profile_706b8ce536187912.jpg"
   },
   "about": {
     "description": "I'm a passionate Software Engineer based in Islamabad, Pakistan, with a BS in Computer Science from Air University. I specialize in building full-stack web and mobile applications using modern JavaScript/TypeScript ecosystems and .NET technologies. I love turning complex problems into simple, elegant solutions.",
@@ -120,7 +121,7 @@
       ],
       "startDate": "Sep 2024",
       "endDate": "Mar 2025",
-      "liveUrl": "http:localhost",
+      "liveUrl": "",
       "githubUrl": "",
       "thumbnail": "",
       "video": "",
@@ -188,7 +189,9 @@
         "Added an AI chatbot for buyer support and real-time messaging for transactions"
       ],
       "tags": [
+        "C#",
         ".NET",
+        "Blazor",
         "MSSQL",
         "AI Chatbot",
         "Real-time Messaging"
@@ -196,10 +199,34 @@
       "startDate": "Oct 2023",
       "endDate": "Dec 2023",
       "liveUrl": "",
-      "githubUrl": "",
+      "githubUrl": "https://github.com/SohaibAsif-5602/DigiPharma",
       "thumbnail": "",
       "video": "",
       "images": []
+    },
+    {
+      "id": "1773310295424",
+      "title": "DigiPharma",
+      "description": "",
+      "highlights": [
+        ""
+      ],
+      "tags": [],
+      "startDate": "",
+      "endDate": "",
+      "liveUrl": "",
+      "githubUrl": "",
+      "thumbnail": "/uploads/projects/1773310295424/71bd6adbb24adc9c.png",
+      "video": "",
+      "images": [
+        "/uploads/projects/1773310295424/5e8089bf72fc549f.png",
+        "/uploads/projects/1773310295424/275151871a374afe.png",
+        "/uploads/projects/1773310295424/49a31c182a475e12.png",
+        "/uploads/projects/1773310295424/208f8d0c521abb13.png",
+        "/uploads/projects/1773310295424/c445a4686901c951.png",
+        "/uploads/projects/1773310295424/40f51ea96e16fe4b.png",
+        "/uploads/projects/1773310295424/f11a0e23e7b72176.png"
+      ]
     }
   ],
   "contact": {
