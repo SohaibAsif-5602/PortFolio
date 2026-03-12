@@ -1,0 +1,212 @@
+{
+  "hero": {
+    "name": "Sohaib Asif",
+    "title": "Software Engineer",
+    "subtitle": "Full-Stack Developer specializing in React, Next.js, Node.js & .NET",
+    "description": "I build modern, performant web and mobile applications. Currently working at TECFolk Pvt. Ltd., crafting scalable SaaS solutions with cutting-edge technologies.",
+    "resumeUrl": "/resume.pdf"
+  },
+  "about": {
+    "description": "I'm a passionate Software Engineer based in Islamabad, Pakistan, with a BS in Computer Science from Air University. I specialize in building full-stack web and mobile applications using modern JavaScript/TypeScript ecosystems and .NET technologies. I love turning complex problems into simple, elegant solutions.",
+    "highlights": [
+      "Full-Stack Web & Mobile Development",
+      "React.js, Next.js & React Native Expert",
+      "Node.js, Express.js & .NET Backend",
+      "AI/ML Integration & Deep Learning",
+      "Agile Development & Team Collaboration"
+    ]
+  },
+  "education": [
+    {
+      "id": "1",
+      "institution": "Air University",
+      "degree": "BS in Computer Science",
+      "location": "Islamabad, Pakistan",
+      "startDate": "Aug 2021",
+      "endDate": "July 2025"
+    }
+  ],
+  "skills": {
+    "frontend": [
+      "React.js",
+      "Next.js",
+      "React Native",
+      "Blazor",
+      "Tailwind CSS",
+      "Bootstrap"
+    ],
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "REST APIs",
+      "C#",
+      ".NET"
+    ],
+    "languages": [
+      "JavaScript",
+      "TypeScript",
+      "C#",
+      "C++",
+      "Python"
+    ],
+    "tools": [
+      "Git",
+      "Postman",
+      "Swagger",
+      "Vercel",
+      "Figma",
+      "Docker"
+    ]
+  },
+  "experience": [
+    {
+      "id": "1",
+      "company": "TECFolk Pvt. Ltd.",
+      "role": "Software Engineer",
+      "startDate": "Jan 2026",
+      "endDate": "Present",
+      "highlights": [
+        "Working on full-stack development using MEAN, MERN, and .NET technologies",
+        "Contributing to SaaS product development, feature implementation, and bug fixing",
+        "Collaborating with team leads and senior engineers in an agile development environment",
+        "Writing clean, maintainable code and integrating RESTful APIs"
+      ]
+    },
+    {
+      "id": "2",
+      "company": "Cyberoide",
+      "role": "Software Engineer",
+      "startDate": "Sep 2025",
+      "endDate": "Dec 2025",
+      "highlights": [
+        "Developed and maintained full-stack web and mobile applications using React.js, Next.js, React Native, Node.js, and Express.js",
+        "Collaborated with cross-functional teams to translate business requirements into production-ready features",
+        "Optimized application performance, improved UI consistency, and fixed production bugs",
+        "Used Git, Postman, Swagger, and Docker for version control, API testing, and deployment workflows"
+      ]
+    },
+    {
+      "id": "3",
+      "company": "National Assembly of Pakistan",
+      "role": "Software Developer Intern",
+      "startDate": "Aug 2024",
+      "endDate": "Sep 2024",
+      "highlights": [
+        "Worked in the IT department developing internal web applications using the MERN stack",
+        "Created an interactive organizational chart web app using React.js and Node.js",
+        "Integrated REST APIs for real-time data updates and internal communication tools",
+        "Assisted in maintaining and upgrading existing systems to improve usability and performance"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "title": "Machiro",
+      "description": "A web and mobile platform for fish farm monitoring and real-time management with AI-powered health predictions.",
+      "highlights": [
+        "Built a web and mobile platform for fish farm monitoring and real-time management",
+        "Used React Native, Next.js, Node.js, Express, and MySQL",
+        "Integrated AI model to predict fish and pond health using environmental sensor data"
+      ],
+      "tags": [
+        "React Native",
+        "Next.js",
+        "Node.js",
+        "MySQL",
+        "AI/ML"
+      ],
+      "startDate": "Sep 2024",
+      "endDate": "Mar 2025",
+      "liveUrl": "http:localhost",
+      "githubUrl": "",
+      "thumbnail": "",
+      "video": "",
+      "images": []
+    },
+    {
+      "id": "2",
+      "title": "Brain CT Classification Model",
+      "description": "A deep learning solution for Brain CT scan classification using TensorFlow/Keras with explainable AI.",
+      "highlights": [
+        "Developed a deep learning solution for Brain CT scan classification using TensorFlow/Keras",
+        "Implemented multiple architectures including Custom CNN, ResNet50V2, and EfficientNetB0",
+        "Integrated Grad-CAM visualization for explainable AI and detailed misclassification analysis"
+      ],
+      "tags": [
+        "Python",
+        "TensorFlow",
+        "Keras",
+        "Deep Learning",
+        "AI"
+      ],
+      "startDate": "Jan 2025",
+      "endDate": "Mar 2025",
+      "liveUrl": "",
+      "githubUrl": "",
+      "thumbnail": "",
+      "video": "",
+      "images": []
+    },
+    {
+      "id": "3",
+      "title": "FastNFresh",
+      "description": "A food ordering system similar to FoodPanda/DoorDash with multi-restaurant support.",
+      "highlights": [
+        "Developed fastnfresh.app, a food ordering system similar to FoodPanda/DoorDash",
+        "Utilized MERN stack with Firebase authentication and OTP verification",
+        "Designed to support multiple restaurants with individual data and storage"
+      ],
+      "tags": [
+        "React.js",
+        "Node.js",
+        "MongoDB",
+        "Firebase",
+        "Express.js"
+      ],
+      "startDate": "Aug 2023",
+      "endDate": "Feb 2024",
+      "liveUrl": "",
+      "githubUrl": "",
+      "thumbnail": "/uploads/projects/3/89f1837c9038930d.PNG",
+      "video": "/uploads/projects/3/0324893806ba2a8c.mp4",
+      "images": [
+        "/uploads/projects/3/8da2f008c9ea6ee9.PNG",
+        "/uploads/projects/3/90d22f4767b706c1.PNG",
+        "/uploads/projects/3/65422767dfa1b7db.PNG",
+        "/uploads/projects/3/67af5edd9b95337b.PNG"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "MAVESHI Cattle Trading",
+      "description": "A secure cattle trading platform with AI chatbot support and real-time messaging.",
+      "highlights": [
+        "Built a secure cattle trading platform using .NET and MSSQL with admin dashboard",
+        "Added an AI chatbot for buyer support and real-time messaging for transactions"
+      ],
+      "tags": [
+        ".NET",
+        "MSSQL",
+        "AI Chatbot",
+        "Real-time Messaging"
+      ],
+      "startDate": "Oct 2023",
+      "endDate": "Dec 2023",
+      "liveUrl": "",
+      "githubUrl": "",
+      "thumbnail": "",
+      "video": "",
+      "images": []
+    }
+  ],
+  "contact": {
+    "email": "sohaibasif.5602@gmail.com",
+    "phone": "+92 320 5608766",
+    "location": "Islamabad, Pakistan",
+    "linkedin": "https://linkedin.com/in/sohaib5602",
+    "github": "https://github.com/SohaibAsif-5602"
+  }
+}
